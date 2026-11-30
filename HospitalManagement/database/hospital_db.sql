@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS hospital_db;
+USE hospital_db;
+
+CREATE TABLE IF NOT EXISTS Patients (
+    PatientID INT PRIMARY KEY AUTO_INCREMENT,
+    Patient_Name VARCHAR(100) NOT NULL,
+    Age INT NOT NULL,
+    Gender VARCHAR(10) NOT NULL,
+    AdmissionDate DATE NOT NULL,
+    Ailment VARCHAR(255) NOT NULL,
+    AssignedDoctor VARCHAR(100) NOT NULL
+);
