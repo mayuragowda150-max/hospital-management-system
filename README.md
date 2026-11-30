@@ -6,12 +6,12 @@ Dashboard
 
 Add Patient
 
-[Dashboard](https://github.com/mayuragowda150-max/hospital-management-system/blob/main/screenshots/Screenshot%202026-11-30%20220636.png)
+[Add Patient](https://github.com/mayuragowda150-max/hospital-management-system/blob/main/screenshots/Screenshot%202026-11-30%20220636.png)
 
 Display Patient
 
-[Dashboard](https://github.com/mayuragowda150-max/hospital-management-system/blob/main/screenshots/Screenshot%202026-11-30%20220716.png)
+[Display Patient](https://github.com/mayuragowda150-max/hospital-management-system/blob/main/screenshots/Screenshot%202026-11-30%20220716.png)
 
 Report
 
-[Dashboard](https://github.com/mayuragowda150-max/hospital-management-system/blob/main/screenshots/Screenshot%202026-11-30%20220658.png)
+[Report](https://github.com/mayuragowda150-max/hospital-management-system/blob/main/screenshots/Screenshot%202026-11-30%20220658.png)
