@@ -196,7 +196,7 @@ https://github.com/SharathNK457/Hospital-Management-System
 
 ## Author
 
-**SHARATH N K**
+**MAYURA**
 
 - GitHub: https://github.com/SharathNK457
 
