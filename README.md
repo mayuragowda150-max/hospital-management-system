@@ -198,7 +198,7 @@ https://github.com/mayuragowda150-max/hospital-management-system.git
 
 **MAYURA**
 
-- GitHub: https://github.com/SharathNK457
+- GitHub: https://github.com/mayuragowda150-max
 
 ---
 
