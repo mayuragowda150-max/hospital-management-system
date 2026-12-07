@@ -188,7 +188,7 @@ The application is deployed using **Railway**.
 - **Live Application:** https://hospital-management-system-production-68ab63e7.up.railway.app/
 - **Backend:** Spring Boot
 - **Database:** Railway MySQL
-- **Source Code:** https://github.com/SharathNK457/Hospital-Management-System
+- **Source Code:** https://github.com/mayuragowda150-max/hospital-management-system.git
 
 ## GitHub Repository
 
