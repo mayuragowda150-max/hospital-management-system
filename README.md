@@ -192,7 +192,7 @@ The application is deployed using **Railway**.
 
 ## GitHub Repository
 
-https://github.com/SharathNK457/Hospital-Management-System
+https://github.com/mayuragowda150-max/hospital-management-system.git
 
 ## Author
 
